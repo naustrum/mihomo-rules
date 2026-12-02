@@ -17,6 +17,7 @@ payload:
   - PROCESS-NAME,StarRail.exe
   - PROCESS-NAME,ZenlessZoneZero.exe
   - PROCESS-NAME,ZFGameBrowser.exe
+  - PROCESS-NAME-WILDCARD,HYP*.exe
 
   # Overwatch
   - PROCESS-NAME,Overwatch.exe
